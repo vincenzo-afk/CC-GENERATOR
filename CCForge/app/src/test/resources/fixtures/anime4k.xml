@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2025-07-23 06:29 PM
+5.0.270.1002578 (1002351)
+6dff462 (Apr 11, 2024 18:17:55)
+-->
+<scene title="4K ANIME CC" width="3840" height="2160" exportWidth="3840" exportHeight="2160" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="5033" fps="30" modifiedTime="1753275588933" amver="1002351" ffver="106" am="com.alightcreative.motion/5.0.270.1002578" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="content://media/external/images/media/5985" filename="IMG_20250723_182009.png" title="IMG_20250723_182009.png" type="image/png" size="477297" orientation="0" infoUpdated="1753275378639" width="900" height="672" />
+  <shape id="10337436" label="IMG_20250723_182009.png" startTime="0" endTime="2032" fillType="media" fillImage="content://media/external/images/media/5985" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="1920.000000,1080.000000,0.000000" />
+    </transform>
+    <property name="size" type="vec2" value="1446.000000,1080.000000" />
+  </shape>
+  <shape id="742997" label="Rectangle 1" startTime="0" endTime="5033" fillType="color" blending="hard-light" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="1920.000000,1080.000000,0.000000" />
+      <opacity value="0.664063" />
+    </transform>
+    <fillColor value="#ff658cb3" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="2291.647217,2291.647217" />
+  </shape>
+  <shape id="742998" label="Rectangle 1 Copy" startTime="0" endTime="5032" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="1920.000000,1080.000000,0.000000" />
+    </transform>
+    <fillColor value="#ff658cb3" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="true">
+      <property name="brightness" type="float" value="0.000000" />
+      <property name="contrast" type="float" value="0.160000" />
+    </effect>
+    <effect id="com.alightcreative.effects.colortemperature" locallyApplied="false">
+      <property name="temperature" type="float" value="6.270000" />
+      <property name="strength" type="float" value="1.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.colortune2" locallyApplied="true">
+      <property name="lift" type="vec3" value="0.000000,0.000000,0.079067" />
+    </effect>
+    <property name="size" type="vec2" value="2291.647217,2291.647217" />
+  </shape>
+  <shape id="742999" label="Rectangle 3" startTime="0" endTime="5032" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="1920.000000,1080.000000,0.000000" />
+      <scale value="19.200001,19.200001" />
+    </transform>
+    <fillColor value="#ff76e291" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float" value="1.000000" />
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.flicker2" locallyApplied="true">
+      <property name="freq" type="float" value="10.000000" />
+      <property name="mag" type="float" value="1.000000" />
+      <property name="seed" type="float" value="10.000000" />
+      <property name="basis" type="int" value="0" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="743000" label="Rectangle 2" startTime="0" endTime="5016" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="1920.000000,1080.000000,0.000000" />
+      <scale value="19.200001,19.200001" />
+    </transform>
+    <fillColor value="#ff8acf63" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.sharpen" locallyApplied="true">
+      <property name="strength" type="float" value="0.100000" />
+      <property name="radius" type="float" value="1.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="true">
+      <property name="saturation" type="float" value="1.000000" />
+      <property name="vib" type="float" value="1.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+</scene>
